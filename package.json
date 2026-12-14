@@ -1,0 +1,13 @@
+{
+  "name": "qa-saucedemo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "cy:open": "cypress open",
+    "test": "cypress run",
+    "test:headed": "cypress run --headed"
+  },
+  "devDependencies": {
+    "cypress": "16.5.1"
+  }
+}
