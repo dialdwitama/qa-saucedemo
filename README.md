@@ -1,4 +1,4 @@
-> **Project reflection:** [Read my reflection post](https://drive.google.com/file/d/1hsGqlukxJygvDEQ2QCk9g9Nb5PVx6bbs/view?usp=sharing)
+> **When i was in Solve Education, i have wrote some reflection as a QA here:** [Read my reflection post](https://drive.google.com/file/d/1hsGqlukxJygvDEQ2QCk9g9Nb5PVx6bbs/view?usp=sharing)
 
 # SauceDemo QA Automation
 
